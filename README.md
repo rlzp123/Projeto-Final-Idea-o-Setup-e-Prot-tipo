@@ -32,6 +32,22 @@ Na entrega e devolução das chaves, inquilinos e proprietários precisam regist
 
 Fluxo: Login/Cadastro → Relatório por Cômodo → Novo/Editar registro → Fotografar Cômodo → Salvar → Relatório atualizado.
 
+## Protótipo — telas principais
+
+As imagens abaixo mostram as três telas do protótipo mobile do VistoriaImóvel: acesso ao relatório, registro fotográfico do cômodo e a terceira tela complementar do fluxo.
+
+### Tela 01 — Login / acesso
+
+![Tela 01 — Login](./01.png)
+
+### Tela 02 — Relatório por cômodo
+
+![Tela 02 — Relatório por cômodo](./02.png)
+
+### Tela 03 — Fotografar cômodo
+
+![Tela 03 — Fotografar cômodo](./03.png)
+
 ## Escopo do MVP
 
 **Incluído:** autenticação, CRUD de registros, classificação do estado de conservação, observações, captura de foto e isolamento dos dados por usuário.
